@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Nimbus</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <aside class="side">
+    <a class="brand" href="#inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#3fe0c0"/><path d="M6 22h7l3-9 6 17 4-11 2 3h6" fill="none" stroke="#08263a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Clínica Nimbus</span>
+    </a>
+    <nav id="nav" aria-label="Secciones"></nav>
+    <p class="disclaimer">Proyecto académico. La clínica, las personas y los datos son ficticios. No se envía ni se guarda información.</p>
+  </aside>
+  <div class="main">
+    <header class="top" id="top">
+      <div><strong id="pname">Mariana Torres</strong><small>Paciente de ejemplo, expediente NB-0427</small></div>
+      <div class="switches" id="switches"></div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal"></dialog>
+  <script src="js/app.js"></script>
+  <script src="js/modules.js"></script>
+  <script src="js/switch.js"></script>
+  <script src="js/start.js"></script>
+</body>
+</html>
